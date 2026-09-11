@@ -1,1 +1,31 @@
-# Name :- Chandrashekhar Patil
+// Part 2 – -------Search for a Book:-----------------
+// # NAME:-CHANDRASHEKHAR PATIL
+// # ROLL NO:-16
+
+
+
+#include <iostream>
+using namespace std;
+int main()
+{
+    int book[5];        // Will store 5 books
+    int searchID;
+    cout << "Enter 5 Book IDs:\n";
+    for (int i = 0; i < 5; i++)
+    {
+        cin >> book[i];
+    }
+    cout << "\nEnter Book ID to search: ";
+    cin >> searchID;
+    for (int i = 0; i < 5; i++)
+    {
+        if (book[i] == searchID)
+        {
+            cout << "Book Found!";
+            return 0;
+        }
+    }
+    cout << "Book Not Found!";
+    return 0;
+}
+
